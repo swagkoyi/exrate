@@ -14,7 +14,6 @@ func RenderSum(one float64, num string) (float64, error) {
 
 	sum := float64(n) * one
 
-	fmt.Println(sum)
 	return sum, err
 }
 

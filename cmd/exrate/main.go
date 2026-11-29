@@ -64,7 +64,7 @@ func main() {
 					if err != nil {
 						log.Fatal("wrong target")
 					}
-					fmt.Printf("%.8f", rate)
+					fmt.Printf("%.5f\n", rate)
 
 					return nil
 				},
@@ -112,7 +112,7 @@ func main() {
 					if err != nil {
 						return err
 					}
-					fmt.Println(two)
+					fmt.Printf("%.5f\n", two)
 					return nil
 				},
 			},
